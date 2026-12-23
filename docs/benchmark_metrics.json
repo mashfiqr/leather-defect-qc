@@ -1,0 +1,13 @@
+{
+  "test_hides": 30,
+  "object_precision": 0.7947,
+  "object_recall": 0.9152,
+  "object_f1": 0.8507,
+  "mean_pixel_iou": 0.7341,
+  "yield_mae_pct_pts": 0.755,
+  "median_cpu_latency_ms": 159.46,
+  "p95_cpu_latency_ms": 166.22,
+  "tp": 151,
+  "fp": 39,
+  "fn": 14
+}
